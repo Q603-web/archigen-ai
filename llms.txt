@@ -40,6 +40,7 @@ Evidence standard: ArchiGen articles are editorial analysis based on cited vendo
 - [AI Rendering on a Mac](https://archigenai.com/ai-rendering-on-a-mac-architects-2026.html): What runs natively on Apple Silicon, what needs a workaround, and where cloud tools fill the gap.
 - [AI Rendering for Small Firms, Budget Tiers](https://archigenai.com/ai-rendering-small-firms-budget-tiers.html): Building an AI rendering stack at free, $50/month, $200/month and studio budgets.
 - [Who Owns Your AI Render, and Can You Bill For It?](https://archigenai.com/who-owns-ai-render-commercial-license-architects-2026.html): Model licences versus rights in generated images, for architects putting renders on fee proposals.
+- [Revit AI Rendering: Plugins and Workflows](https://archigenai.com/revit-ai-rendering.html): Guides grouped by plugins, image uploads, design handoffs and BIM claim checks.
 
 ## Sections
 
@@ -58,6 +59,10 @@ Evidence standard: ArchiGen articles are editorial analysis based on cited vendo
 Every indexable ArchiGen article, grouped by topic. Articles under correction are excluded until they are rewritten.
 
 ### Recently published
+
+- [ComfyUI Archviz Animation Flicker: A Fix](https://archigenai.com/comfyui-archviz-animation-flicker.html): Fix flicker in a ComfyUI archviz animation by comparing source frames, depth control and output before repairing a surface or changing the graph.
+
+- [AI Zoning Analysis Tool: Check One Parcel](https://archigenai.com/ai-zoning-analysis-tool.html): Choose an AI zoning analysis tool by tracing one parcel from map to rule. Compare Zoneomics and TestFit with a two-envelope exercise before buying.
 
 - [AI-Augmented Architectural Visualizations](https://archigenai.com/ai-augmented-architectural-visualizations.html): How to make AI-augmented architectural visualizations for a material decision: choose the edit, check the geometry and show the client a fair comparison.
 
@@ -448,6 +453,3 @@ Every indexable ArchiGen article, grouped by topic. Articles under correction ar
 - [Real-Time Engines Are Absorbing AI Rendering](https://archigenai.com/real-time-renderers-absorbing-ai-architects-2026.html): Chaos Vantage, Enscape, Twinmotion and D5 now fill AI rendering lists because they added AI. Why engines win the boring middle, and where standalone tools fit.
 - [Should Architects Bring Visualization In-House With AI?](https://archigenai.com/ai-rendering-bring-basic-visualization-in-house-architects-2026.html): A practical test for deciding which architectural visualization work AI lets a small firm bring in-house, and which images still belong with a specialist.
 - [ComfyUI Sketch Renders: Nodes and Models](https://archigenai.com/comfyui-sketch-to-photoreal-architecture.html): Choose ComfyUI nodes and models for architectural sketch renders: line preprocessors, compatible FLUX files, model licences and workflow JSON structure.
-
-## Revit AI rendering
-- [Revit AI Rendering: Plugins and Workflows](https://archigenai.com/revit-ai-rendering.html): Guides grouped by plugins, image uploads, design handoffs and BIM claim checks.

@@ -2196,7 +2196,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://archigenai.com/ai-zoning-analysis-tool.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://archigenai.com/comfyui-archviz-animation-flicker.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://archigenai.com/revit-ai-rendering.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
