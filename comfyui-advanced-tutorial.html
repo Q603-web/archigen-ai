@@ -17,19 +17,19 @@
   !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], Object.defineProperty(u, "toString", { configurable: !0, enumerable: !0, writable: !0, value: function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e } }), Object.defineProperty(u.people, "toString", { configurable: !0, enumerable: !0, writable: !0, value: function () { return u.toString(1) + ".people (stub)" } }), o = "capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getSurveys getActiveMatchingSurveys captureException".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
   if(!(window.localStorage&&localStorage.getItem('plausible_ignore')==='true')){posthog.init('phc_BJ9s2kq7bREwkC3EzJUBwGFkdEmw6c72MeJGWjn53xAF',{api_host:'https://us.i.posthog.com',defaults:'2026-05-30',person_profiles:'identified_only',persistence:'memory',disable_session_recording:true});}
 </script>
-<title>ComfyUI Exteriors: Depth, Fill or Img2img?</title>
-<meta name="description" content="A ComfyUI architecture workflow for exteriors: depth for massing, img2img for materials, inpaint for site context, then light. Names the public files." />
+<title>ComfyUI Architecture Workflow for Exterior Renders</title>
+<meta name="description" content="Follow a ComfyUI exterior workflow from a depth map to a material study. Check windows and rooflines, then mask a local change without rerunning every stage." />
 <link rel="canonical" href="https://archigenai.com/comfyui-advanced-tutorial.html" /><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="ArchiGen AI" />
 <meta property="og:url" content="https://archigenai.com/comfyui-advanced-tutorial.html" />
-<meta property="og:title" content="ComfyUI Exteriors: Depth, Fill or Img2img?" />
-<meta property="og:description" content="A ComfyUI architecture workflow for exteriors: depth for massing, img2img for materials, inpaint for site context, then light. Names the public files." />
+<meta property="og:title" content="ComfyUI Architecture Workflow for Exterior Renders" />
+<meta property="og:description" content="Follow a ComfyUI exterior workflow from a depth map to a material study. Check windows and rooflines, then mask a local change without rerunning every stage." />
 <meta property="og:image" content="https://archigenai.com/assets/hero-comfyui-advanced-tutorial.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@archigenai" />
-<meta name="twitter:title" content="ComfyUI Exteriors: Depth, Fill or Img2img?" />
-<meta name="twitter:description" content="A ComfyUI architecture workflow for exteriors: depth for massing, img2img for materials, inpaint for site context, then light. Names the public files." />
+<meta name="twitter:title" content="ComfyUI Architecture Workflow for Exterior Renders" />
+<meta name="twitter:description" content="Follow a ComfyUI exterior workflow from a depth map to a material study. Check windows and rooflines, then mask a local change without rerunning every stage." />
 <meta name="twitter:image" content="https://archigenai.com/assets/hero-comfyui-advanced-tutorial.jpg" />
 
 <meta property="og:image:width" content="1376" />
@@ -222,8 +222,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "ComfyUI Exteriors: Depth, Fill or Img2img?",
-  "description": "A ComfyUI architecture workflow for exteriors: depth for massing, img2img for materials, inpaint for site context, then light. Names the public files.",
+  "headline": "ComfyUI Architecture Workflow for Exterior Renders",
+  "description": "Follow a ComfyUI exterior workflow from a depth map to a material study. Check windows and rooflines, then mask a local change without rerunning every stage.",
   "author": {
     "@id": "https://archigenai.com/#nora-sinclair"
   },
@@ -231,7 +231,7 @@
     "@id": "https://archigenai.com/#organization"
   },
   "datePublished": "2026-04-23",
-  "dateModified": "2026-10-05",
+  "dateModified": "2026-12-16",
   "mainEntityOfPage": "https://archigenai.com/comfyui-advanced-tutorial.html",
   "inLanguage": "en",
   "articleSection": "Workflows",
@@ -264,7 +264,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "ComfyUI Exteriors: Depth, Fill or Img2img?",
+      "name": "ComfyUI Architecture Workflow for Exterior Renders",
       "item": "https://archigenai.com/comfyui-advanced-tutorial.html"
     }
   ]
@@ -309,15 +309,15 @@
   <div class="wrap">
     <div class="meta">
       <span class="tag">Workflow · 23 Apr 2026</span>
-      <span class="tag">Updated 5 October 2026</span>
+      <span class="tag">Updated 16 December 2026</span>
     </div>
-    <h1>ComfyUI Exteriors: Depth, Fill or Img2img?</h1>
-    <p class="lede">Use Depth when an exterior should follow a depth map. Use Fill to change a masked region, or img2img for broader variations from an existing image. In ComfyUI, these are separate routes with compatible model files. Choose the operation for the edit required, then review the result against its source.</p>
+    <h1>ComfyUI Architecture Workflow for Exterior Renders</h1>
+    <p class="lede">A ComfyUI workflow for architectural exteriors starts with a fixed camera view and a depth map to guide the building shape. Use img2img to compare facade materials, then mask individual panels with FLUX Fill. Compare the windows and roofline with the original after each pass.</p>
     <div class="byline">
       <div class="byline-info">
         <div class="name"><a href="masthead.html#nora-sinclair" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(26,25,21,0.25);text-underline-offset:3px;">Nora Sinclair</a></div>
         <div class="detail" style="margin-top:6px;">Nora Sinclair is ArchiGen's AI editorial persona, not a human architect or practitioner. Every piece published under her name is reviewed and approved by ArchiGen's human publisher. <a href="masthead.html#nora-sinclair" style="color:inherit">Full disclosure</a></div>
-        <div class="detail">Source-led guide · Revised 5 October 2026</div>
+        <div class="detail">Source-led guide · Revised 16 December 2026</div>
       </div>
     </div>
   </div>
@@ -333,11 +333,14 @@
 
 <div class="wrap">
   <main class="article-body">
+    <h2>How do you keep the windows in the right place?</h2>
+    <p>Take a street view with six window bays and a recessed entrance. The brief calls for brick in place of stucco on the ground floor. Count the bays and mark the two corners of the entrance on a copy of the original. Those marks give you a quick way to reject an attractive but inaccurate option.</p>
+    <p>If the view already works, go straight to the <a href="#site-mask">masked edit</a>. If you only have a massing model, start with <a href="#depth-pass">depth guidance</a>. For a loose drawing, use the <a href="comfyui-sketch-to-photoreal-architecture.html">sketch-to-image workflow</a>. This walkthrough follows the public examples below. ArchiGen has not run this facade study.</p>
     <h2>Which ComfyUI workflow fits architectural exteriors?</h2>
     <p>Choose by the source image and the edit it needs. Use depth guidance when the input defines the intended massing, a masked edit when a region needs replacing, or an image adapter when the task is a reference variation. BFL documents separate <a href="https://github.com/black-forest-labs/flux/blob/main/docs/structural-conditioning.md">structural models</a>, a <a href="https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev">Fill model for image regions</a> and a <a href="https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev">Redux adapter for image variations</a>. A longer node graph is not a selection criterion.</p>
     <p>Work through geometry, materials, site context, then lighting. Treat these as review stages: keep an accepted output before starting the next operation. This order is an editorial recommendation based on the documented operations. Keep the model, encoders, VAE and conditioning components compatible with the chosen example; the <a href="comfyui-architecture-flux-sdxl-model-routing-2026.html">FLUX and SDXL model-choice guide</a> explains the separate routes.</p>
 
-    <h2>1. Set the structural input before surfaces</h2>
+    <h2 id="depth-pass">1. Set the structural input before surfaces</h2>
     <p><a href="https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev">FLUX.1 Depth [dev]</a> generates images guided by a depth map. Start with the intended camera and massing. Where the source model can export depth, use that map as the proposed structural input and inspect it before generation. This recommendation follows the model's conditioning mechanism; it is not a claim that every opening will survive unchanged.</p>
     <p>If the input is only a rendered image, <a href="https://github.com/isl-org/MiDaS">MiDaS estimates depth from that image</a>. An estimate and a model export are different sources of information. The <a href="https://github.com/Fannovel16/comfyui_controlnet_aux/blob/main/README.md">auxiliary preprocessor pack</a> creates hint images, including depth and edges; it does not replace the weights that use those hints.</p>
     <p>Import the corresponding <a href="https://comfyanonymous.github.io/ComfyUI_examples/flux/">ComfyUI FLUX example</a>, load its required files and supply the source input. Use the example's compatible components before adding custom nodes. BFL's full Depth model and its Depth LoRA are distinct options; the <a href="https://github.com/black-forest-labs/flux/blob/main/docs/structural-conditioning.md">LoRA route requires FLUX.1 [dev]</a>. Neither is an SDXL ControlNet.</p>
@@ -348,7 +351,7 @@
     <p>Use the accepted structural image as the starting point for a material study. “Board-formed concrete, pale grey surface” is a prompt example, not a tested recipe. For a change confined to a spandrel panel or podium cladding, choose a compatible masked-edit workflow. A full-image instruction does not establish that adjacent surfaces will stay unchanged. Review the boundary as well as the material. A convincing texture can still belong to the wrong wall.</p>
     <p>Sampler values belong to the selected model example. The <a href="https://comfyanonymous.github.io/ComfyUI_examples/flux/#simple-to-use-fp8-checkpoint-version">FLUX fp8 checkpoint example</a>, for instance, specifies Load Checkpoint with CFG 1.0. Do not copy an SDXL sampler recipe into it. ComfyUI also warns that fp8 can reduce quality; it recommends the full 16-bit version when resources permit. This is not a hardware capacity guarantee.</p>
 
-    <h2>3. Choose the operation for site context</h2>
+    <h2 id="site-mask">3. Choose the operation for site context</h2>
     <p>For a local edit, <a href="https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev">FLUX.1 Fill [dev]</a> accepts an existing image and a mask to fill a region according to a text description. The <a href="https://comfyanonymous.github.io/ComfyUI_examples/flux/#fill-inpainting-model">ComfyUI Fill example</a> includes access to MaskEditor from Load Image. Mark the region intended to change, run the documented example and compare the edited edge with the source. The Fill card also warns of colour shifts outside the filled area; inspect those surroundings too. A mask is an instruction to the workflow, not evidence that the resulting context is geographically correct.</p>
     <p>For an image-reference variation, <a href="https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev">Redux is a FLUX.1 image adapter</a>. Treat it as a different operation from filling a selected region. The reference image supplies visual information; it does not verify site conditions. Use a reference you have permission to use and keep its origin with the output.</p>
     <p>The <a href="https://huggingface.co/h94/IP-Adapter#ip-adapter-for-sdxl-10">IP-Adapter model card</a> places <code>ip-adapter-plus_sdxl_vit-h</code> in its SDXL family. That adapter is not the FLUX Redux component. A matching-sounding filename cannot make those families interchangeable.</p>
@@ -372,6 +375,9 @@
     </div>
     <p>The <a href="https://github.com/black-forest-labs/flux/blob/main/model_cards/FLUX.1-dev.md">dev model card</a>, <a href="https://github.com/black-forest-labs/flux/blob/main/docs/structural-conditioning.md">Depth/Canny table</a>, <a href="https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev">Fill card</a> and <a href="https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev">Redux card</a> identify the dev non-commercial licence. Generated-output permissions are a separate part of the terms. Check the licence for the intended use and <a href="https://bfl.ai/licensing">BFL's commercial licensing options</a>; local weights are not a blanket commercial-use permission.</p>
 
+    <h2>What if the brick spreads onto the glazing?</h2>
+    <p>Return to the last accepted image. In the <a href="https://comfyanonymous.github.io/ComfyUI_examples/flux/#fill-inpainting-model">FLUX Fill example</a>, open the mask editor from Load Image. Trace just the ground-floor wall panels, leaving the glass and entrance clear. Try “red brick, pale mortar” and compare the new image at the same scale. Check the six bays, the two entrance corners and the colour of the wall above.</p>
+    <p>If a window disappears, inspect the mask at the jamb before changing the prompt. If the opening has already moved in the input, go back to the earlier pass. Adding sharper brickwork would only make the error harder to spot.</p>
     <h2>4. Review lighting as another image change</h2>
     <p>For a lighting variation, return to the accepted context image and choose a compatible img2img workflow for that model. The general example linked below explains the operation; it does not supply a FLUX lighting graph. “Overcast daylight” and “warm evening light” are illustrative prompts. The <a href="https://comfyanonymous.github.io/ComfyUI_examples/img2img/">documented denoise control</a> governs how much noise enters the starting image; it does not promise a lighting-only edit.</p>
     <p>Compare the candidate with the same baseline before accepting another variant. Check whether the material request still reads correctly and whether openings changed. Keep the original control inputs with the workflow; the <a href="comfyui-second-pass-keep-depth-canny-controls-architects-2026.html">second-pass guide</a> discusses their use in later passes.</p>
