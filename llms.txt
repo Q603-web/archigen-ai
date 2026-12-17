@@ -60,6 +60,8 @@ Every indexable ArchiGen article, grouped by topic. Articles under correction ar
 
 ### Recently published
 
+- [AI Plan Design Software Recommendations](https://archigenai.com/ai-plan-design-software-recommendations.html): Compare Maket, Finch and TestFit for house plans, apartment floors and site layouts. Use a 600 mm design change to see which editor earns its fee.
+
 - [ComfyUI Archviz Animation Flicker: A Fix](https://archigenai.com/comfyui-archviz-animation-flicker.html): Fix flicker in a ComfyUI archviz animation by comparing source frames, depth control and output before repairing a surface or changing the graph.
 
 - [AI Zoning Analysis Tool: Check One Parcel](https://archigenai.com/ai-zoning-analysis-tool.html): Choose an AI zoning analysis tool by tracing one parcel from map to rule. Compare Zoneomics and TestFit with a two-envelope exercise before buying.
