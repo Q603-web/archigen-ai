@@ -40,6 +40,7 @@ Evidence standard: ArchiGen articles are editorial analysis based on cited vendo
 - [AI Rendering on a Mac](https://archigenai.com/ai-rendering-on-a-mac-architects-2026.html): What runs natively on Apple Silicon, what needs a workaround, and where cloud tools fill the gap.
 - [AI Rendering for Small Firms, Budget Tiers](https://archigenai.com/ai-rendering-small-firms-budget-tiers.html): Building an AI rendering stack at free, $50/month, $200/month and studio budgets.
 - [Who Owns Your AI Render, and Can You Bill For It?](https://archigenai.com/who-owns-ai-render-commercial-license-architects-2026.html): Model licences versus rights in generated images, for architects putting renders on fee proposals.
+- [Revit AI Rendering: Plugins and Workflows](https://archigenai.com/revit-ai-rendering.html): Guides grouped by plugins, image uploads, design handoffs and BIM claim checks.
 
 ## Sections
 
