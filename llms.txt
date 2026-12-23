@@ -66,6 +66,8 @@ Every indexable ArchiGen article, grouped by topic. Articles under correction ar
 
 ### Recently published
 
+- [AI Tools for Site Selection: Rank the Parcels](https://archigenai.com/ai-tools-for-site-selection.html): Compare LandGate, ArcGIS, TestFit and Forma for site selection. See how moving one entrance changes which housing parcel deserves a second look.
+
 - [Forma Building Design vs Snaptrude](https://archigenai.com/forma-building-design-vs-snaptrude.html): Choose Forma Building Design for facade and unit studies or Snaptrude for room targets. Compare both on one housing brief and a Revit handoff.
 
 - [AI Plan Design Software Recommendations](https://archigenai.com/ai-plan-design-software-recommendations.html): Compare Maket, Finch and TestFit for house plans, apartment floors and site layouts. Use a 600 mm design change to see which editor earns its fee.
