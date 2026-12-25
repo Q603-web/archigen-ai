@@ -66,6 +66,8 @@ Every indexable ArchiGen article, grouped by topic. Articles under correction ar
 
 ### Recently published
 
+- [Veras Pricing: Is Pro Worth $145.20 More?](https://archigenai.com/veras-pricing.html): Compare Veras Starter, Pro and Ultra credits, annual US prices and the cost of extra revisions with a six-view library budget for architects.
+
 - [AI Tools for Site Selection: Rank the Parcels](https://archigenai.com/ai-tools-for-site-selection.html): Compare LandGate, ArcGIS, TestFit and Forma for site selection. See how moving one entrance changes which housing parcel deserves a second look.
 
 - [Forma Building Design vs Snaptrude](https://archigenai.com/forma-building-design-vs-snaptrude.html): Choose Forma Building Design for facade and unit studies or Snaptrude for room targets. Compare both on one housing brief and a Revit handoff.
