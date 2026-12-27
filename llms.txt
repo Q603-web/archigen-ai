@@ -66,6 +66,7 @@ Every indexable ArchiGen article, grouped by topic. Articles under correction ar
 
 ### Recently published
 
+- [Best AI for Architecture Design: My Four Picks](https://archigenai.com/best-ai-for-architecture-design.html): Choose between Snaptrude, Forma, Finch and Veras with a library conversion brief, from a shared lobby to daylight, apartment layouts and bronze doors.
 - [Veras Pricing: Is Pro Worth $145.20 More?](https://archigenai.com/veras-pricing.html): Compare Veras Starter, Pro and Ultra credits, annual US prices and the cost of extra revisions with a six-view library budget for architects.
 
 - [AI Tools for Site Selection: Rank the Parcels](https://archigenai.com/ai-tools-for-site-selection.html): Compare LandGate, ArcGIS, TestFit and Forma for site selection. See how moving one entrance changes which housing parcel deserves a second look.
