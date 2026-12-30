@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-30",
+  "scope": "Three matching pairs of Blender views were the inputs to two separate studies. The published boards use ImageGen directly on the corresponding Blender pair. The local FLUX variants were evaluated separately and are excluded from the boards and the November timing.",
+  "software": "Blender 5.3, Cycles, 48 samples, FLUX.2 Klein Base 4B in local ComfyUI",
+  "camera": "Coordinates are meters. Origin is at the center of the rear edge of the plan. X increases toward viewer right from outside, depth toward the porch. Height is from the bottom level outside or suite level inside. Horizontal 36 mm sensor.",
+  "exterior": {
+    "eye": [
+      -29,
+      48,
+      2.35
+    ],
+    "aim": [
+      -5,
+      7,
+      2.35
+    ],
+    "lensMM": 28,
+    "shiftY": 0.092,
+    "prompt": "A real architectural editorial photograph at golden hour on a Caribbean island, low oblique street-level view of the long small boutique hotel's sea facing elevation. Exact original four curved porch bays with delicate railings, the same recessed terraces, doors, windows and stepped roof silhouette. Luxurious ivory limewash over pale hand cut coral limestone, bronze framed glazing with subtle warm reflections, sun grazing textured stone, rich timber reveals, long soft palm shadows on the pale sandy foreground, sea grape and native tropical planting. Low sunlight from camera left, clear blue sky, soft distant clouds, quiet warm welcoming rooms. Crisp natural true photographic detail, slightly imperfect surfaces and grounded shadows, architectural photography on a shift lens, no people or text."
+  },
+  "interior": {
+    "eye": [
+      -3.4,
+      1.32,
+      1.48
+    ],
+    "aim": [
+      -3.1,
+      7.3,
+      1.48
+    ],
+    "lensMM": 20,
+    "shiftY": 0.045,
+    "prompt": "Professional architectural photograph of a beautifully finished quiet luxury Caribbean boutique hotel suite, looking through the central glass double terrace doors to a turquoise ocean horizon and clear sky, daylight on ivory honed travertine, finely troweled warm lime plaster, soft natural white linen upholstery, walnut coffee table, slim patinated bronze metalwork, restrained grain and joinery details. Preserve precisely the one central glazed door group, two tall narrow side windows, upper mezzanine bridge and flanking railings, original furniture and framing. Sunlit plaster and delicate contact shadows, subtle reflected light, true realistic woven fabrics, editorial interiors photography with a shift lens. No people or text."
+  },
+  "exposureEV_exterior_interior": {
+    "astra": [
+      0,
+      0.65
+    ],
+    "fable": [
+      0,
+      0.5
+    ],
+    "carbon": [
+      -1.65,
+      -1.55
+    ]
+  },
+  "seeds": [
+    91131,
+    91132,
+    91133,
+    91134
+  ],
+  "settings": "1280 x 800. VAE-encoded reference. Euler, simple schedule, 20 steps, CFG 5, denoise 0.63. No ControlNet. Prompts identical across all three projects per view.",
+  "views": [
+    {
+      "scene": "astra",
+      "view": "exterior",
+      "originalSourceHash": "93869e5d4b663d60831824f0f8130f96f97de8a7e7aade8fef446b39b0f5b375",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 28.0,
+          "originalSHA256": "e3c6cfd96111b9fdcd4103f1cf5cc088611cf197a8cd335c65a0367602615bfb"
+        },
+        {
+          "seed": 91132,
+          "seconds": 23.0,
+          "originalSHA256": "0ca69815bec2727a1dfbbb94bbc442e84692d864b56380eabc8c09e17592fcdf"
+        },
+        {
+          "seed": 91133,
+          "seconds": 23.0,
+          "originalSHA256": "392c4a848c2686a0525ada24127547e9a3dc754547bbe648cd712882e921e066"
+        },
+        {
+          "seed": 91134,
+          "seconds": 27.2,
+          "originalSHA256": "fb95f4d88e39313860f2403a42fc39d2be68612a7064296281627d44243aa330"
+        }
+      ]
+    },
+    {
+      "scene": "astra",
+      "view": "interior",
+      "originalSourceHash": "cb1bdfb99f96a6226eb93d07cacc0203cf9909fbb6c5cee2348cf402fb909fc4",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 23.0,
+          "originalSHA256": "783028cc5ad5c17f6d969c8bd6087e003f607a2285fb0536faf61bd9c8e67fee"
+        },
+        {
+          "seed": 91132,
+          "seconds": 23.0,
+          "originalSHA256": "3b91f3608ac4e00011633c2bf702f1ae4c9fe2acf89561919234a07cd84bbb69"
+        },
+        {
+          "seed": 91133,
+          "seconds": 22.3,
+          "originalSHA256": "ed76652982aa5a979c0e48d8addca80448b94d82fa3b40d09d7ba694c08e63c2"
+        },
+        {
+          "seed": 91134,
+          "seconds": 22.3,
+          "originalSHA256": "d3961b1cc243c581243f5b0126eb0d014871bf693c13a1d269d9bd4a9fa454e9"
+        }
+      ]
+    },
+    {
+      "scene": "fable",
+      "view": "exterior",
+      "originalSourceHash": "b82f5922846383327ac0eef0e5cb1df9019e24015670042fadfb112392ad8d67",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 23.0,
+          "originalSHA256": "4c0e4e6c117795684b2726642aa66fa0ceb0b253d0864745f4c3f043ac0be211"
+        },
+        {
+          "seed": 91132,
+          "seconds": 23.0,
+          "originalSHA256": "470d43adf40b055a827d9b1a398997d893f9941b91b9bf29b7f472a0b9f422d6"
+        },
+        {
+          "seed": 91133,
+          "seconds": 22.3,
+          "originalSHA256": "b16d75d090ace55cc94bcdce81682e12124add4dac17b260297e131cf1b57611"
+        },
+        {
+          "seed": 91134,
+          "seconds": 22.2,
+          "originalSHA256": "ac2f453f03ef60912d76482c61222d34d0986728ac77e3bbcbf60ac3df220487"
+        }
+      ]
+    },
+    {
+      "scene": "fable",
+      "view": "interior",
+      "originalSourceHash": "c7a47217f0921870e330ccf20c29c238821a72f188d176e1215b921612f57f28",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 23.0,
+          "originalSHA256": "a6485b2978deafd8099b31797c5910cabaf2151c91596f687b9309b8fbf560bc"
+        },
+        {
+          "seed": 91132,
+          "seconds": 23.0,
+          "originalSHA256": "b198fa5d1e3bde1c739cbf06fede09c20c35aca69867d0785092e2418dea9f48"
+        },
+        {
+          "seed": 91133,
+          "seconds": 22.3,
+          "originalSHA256": "241c82ea3f22fda85c4372ee1b144008f98b1938131c7350475d99d472336221"
+        },
+        {
+          "seed": 91134,
+          "seconds": 22.3,
+          "originalSHA256": "c102481b93441ebfc0604fb75685ae2a303fa607a36cca78cf79ad5bea4d3e1b"
+        }
+      ]
+    },
+    {
+      "scene": "carbon",
+      "view": "exterior",
+      "originalSourceHash": "4b0eeeaddbb3e0f0c0b1cb35373270bcd61dc5ecae5c32f4237aaaa3077f1351",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 23.0,
+          "originalSHA256": "18fef1761b93824d9755c8edb37f21d741718350ef8e75e9c1866da2863ea935"
+        },
+        {
+          "seed": 91132,
+          "seconds": 23.0,
+          "originalSHA256": "3c6a7eec952fb99ea220471880984a03ea1184469e22920deb4b660d2d817f85"
+        },
+        {
+          "seed": 91133,
+          "seconds": 22.3,
+          "originalSHA256": "52dd39395e473d07b261798e0733bb1748078cec1b1089c3c72cec6915b34bea"
+        },
+        {
+          "seed": 91134,
+          "seconds": 22.3,
+          "originalSHA256": "cfed9ecf55fdbe6cd3a06cfc3ff9816a53b8a9ed6ff1604e6e07b364afed3327"
+        }
+      ]
+    },
+    {
+      "scene": "carbon",
+      "view": "interior",
+      "originalSourceHash": "b7ef0e2b46a55237292f2d1d05c0375916c71d98e876c35686e15a98aaf33a20",
+      "runs": [
+        {
+          "seed": 91131,
+          "seconds": 23.0,
+          "originalSHA256": "e4f82f540504d50b89ad1082e97746b047be4700c71ea8e65df258e87cc2808c"
+        },
+        {
+          "seed": 91132,
+          "seconds": 22.3,
+          "originalSHA256": "15d9819026696163c2fc606a0946d045d7927dd136eaa25cdfbc16ff13a8ff76"
+        },
+        {
+          "seed": 91133,
+          "seconds": 22.3,
+          "originalSHA256": "a17c532ab8aed1e3a3ac4040f311e2f04f2071e84ff7259cf91178265fb01b55"
+        },
+        {
+          "seed": 91134,
+          "seconds": 22.3,
+          "originalSHA256": "abe14ae5caa9c80b9f1824112e9896b5210423d9f9ba82ecaa49a7395eae0ce2"
+        }
+      ]
+    }
+  ],
+  "finishing": {
+    "method": "ChatGPT ImageGen, one paired reference per design, identical direction for all three. Each output is an illustration and may change fine details.",
+    "prompt": "Re-render this EXACT architectural presentation diptych with ultra-photorealistic, high-end boutique hotel photography quality, preserving the framing, color family and actual building. One single 4:5 vertical image with two equal, perfectly flush landscape photographs, upper and lower halves, borderless, no words, no margins. Use the supplied top and bottom panels as strict geometry and camera plates. Keep ALL of the hotel and the identical shapes, number and positions of raised roof bays, every top-level window group, floors, terraces, balcony cutouts, rails, supporting columns, doors, windows and wall widths. No redesign, no added floors, no pools where there is no water, no extra buildings. Fix flat CG shading by adding real surface texture, micro shadows and exquisite natural light. UPPER PHOTO: exceptional quiet Caribbean island boutique hotel at late golden hour, fine warm hand-textured ivory limestone plaster, soft variation and patina, exact original roof color and shape with tactile detail, breathtaking natural light glancing across the walls from the left, detailed glass with individual soft reflections and some sheer curtains, dark bronze hardware, subtle warm interior lamps seen in the shade, a few carefully placed palms, restrained natural tropical planting and textured foreground following the site shown. Preserve sky space and full width. LOWER PHOTO: photo editorial of the EXACT mezzanine suite, original centered camera, keep the big central overhead bridge and its proportions, rail types and upstairs windows, clear view through the ONE central pair of glazed doors flanked by exactly one narrow window each side, to a real turquoise Caribbean sea and low distant islands through the glass. Preserve furniture layout and count. Fit out the same furniture with beautiful tactile ivory linen, rich grain, matte walnut, fine travertine, tiny artisan ceramics, subtle bronze. Soft reflected golden daylight across honed stone and plaster. Distinctly real, expensive, careful, quiet, never an illustration or plastic 3D render. No people, cars, text, branding, labels, frames or graphics.",
+    "boardDimensions": [
+      1122,
+      1402
+    ]
+  },
+  "interruption": "The local runner stopped after the first 18 renders. The six outstanding fourth-seed jobs were resubmitted unchanged. Times cover successful execution or local wait including polling, not total cost or time lost on interruption."
+}

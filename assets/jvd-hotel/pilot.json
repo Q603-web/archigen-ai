@@ -1,0 +1,102 @@
+{
+  "pilotDate": "2026-11-23",
+  "auditDate": "2026-12-30",
+  "scope": "One attempt per workflow using a common conceptual brief. Machine timestamps measure elapsed process time including retries. No aggregate score. Model IDs are local launch selections.",
+  "inputsMatch": {
+    "SITE PLAN.jpg": true,
+    "UPPER FLOOR PLANS.jpg": true,
+    "BASE FLOOR PLANS.jpg": true,
+    "BRIEF.md": true
+  },
+  "runs": [
+    {
+      "id": "gpt-6.2-astra",
+      "startedUTC": "2026-11-23T15:12:54+00:00",
+      "endedUTC": "2026-11-23T15:31:00+00:00",
+      "elapsedSeconds": 1086,
+      "film": {
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "24/1",
+        "duration": "10.000000",
+        "nb_frames": "240"
+      },
+      "filmSHA256": "8ca397ab51f3fde295b627812a88b35a17f2d5b1ace72fdef0990611c4d3797c",
+      "frameIndexZeroBased": 132,
+      "stillFileDateUTC": "2026-11-23",
+      "archiveCheck": {
+        "cameras": 11,
+        "spanMetres": 55.88,
+        "rendered": true,
+        "elevations": 4,
+        "cutaways": 4,
+        "stills": 2,
+        "caveat": "Original pilot files."
+      }
+    },
+    {
+      "id": "claude-fable-5-2",
+      "startedUTC": "2026-11-23T15:12:54+00:00",
+      "endedUTC": "2026-11-23T15:47:58+00:00",
+      "elapsedSeconds": 2104,
+      "film": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "10.000000",
+        "nb_frames": "240"
+      },
+      "filmSHA256": "91de51091f3fe2b4f3c8c954665510c154a3bcc7927961a3fcf088abe3e2734f",
+      "frameIndexZeroBased": 132,
+      "stillFileDateUTC": "2026-11-23",
+      "archiveCheck": {
+        "cameras": 11,
+        "spanMetres": 55.88,
+        "rendered": true,
+        "elevations": 4,
+        "cutaways": 4,
+        "stills": 2,
+        "caveat": "Original pilot files."
+      }
+    },
+    {
+      "id": "gemini-4-neon-high",
+      "startedUTC": "2026-11-23T15:12:54+00:00",
+      "endedUTC": "2026-11-23T15:51:16+00:00",
+      "elapsedSeconds": 2302,
+      "film": {
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "24/1",
+        "duration": "10.000000",
+        "nb_frames": "240"
+      },
+      "filmSHA256": "deae51bf9552c6c6ef2b81240a12d5e0b4825a3e702b838b45bcf6c38cb71e8b",
+      "frameIndexZeroBased": 132,
+      "stillFileDateUTC": "2026-12-12",
+      "archiveCheck": {
+        "cameras": 11,
+        "spanMetres": 55.88,
+        "rendered": true,
+        "elevations": 4,
+        "cutaways": 4,
+        "stills": 2,
+        "caveat": "The current scene and stills are a December revision by Gemini 4 Carbon in the Neon folder. The November film and timer belong to Neon."
+      }
+    }
+  ],
+  "imageSHA256": {
+    "astra-board.jpg": "7c24e60a5afad6c35df1ad005061a8a9624d6517fcd9b02ed4bac1093dfe6c25",
+    "astra-exterior-base.jpg": "f6c1d8f1ec8fbd4aef6e8774897b4cea3862739fc96919f5023030f41925b481",
+    "astra-interior-base.jpg": "fcf8c47d7168f434a63316364eff24a13b7dacf26c08fb28ae3882b7345ca30b",
+    "astra-stair.png": "4098582cdf8bd5484980a8736d16c435164378391014d186755062e2a8df4788",
+    "carbon-board.jpg": "3ab94298c480d1ac317d30d3f0263d434bc3c6bfc39de5a1454916a032ac2d74",
+    "carbon-exterior-base.jpg": "d4fb2d98a1775d696d1786d68041717c3112f2bf0c8aaca2073bb91e3fec8994",
+    "carbon-interior-base.jpg": "e86f25ff751ca56f96856eda898afa606d0a983a4615a3e08f06ab1ef0f9691f",
+    "fable-board.jpg": "3ca70cf78a7a2c3d6ab583164a609a13e63363a24e6c7d182be03b32c707d5e5",
+    "fable-exterior-base.jpg": "997e92fb63e4f2efb6b58b0de9b7a72ca58e6ebd8c9ad70150883a25d1a5c1f4",
+    "fable-interior-base.jpg": "72a3411fc1bffd522a72219320c8b4ae8921124206adf138a88fb6ff7273caea",
+    "fable-stair.png": "83f97f7bc95254d12b2ecaed788908205e5ece4d1f7a0d079b712016dba56030",
+    "neon-stair.png": "fa7f0bb808ec39a6ecca601bfc1c23455235c70c0ff39c14daaa3586e916e8e3"
+  }
+}

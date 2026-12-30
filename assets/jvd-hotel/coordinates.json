@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-30",
+  "scope": "One text-only attempt per model. No plans supplied. Each field earns one point only if the entire result matches.",
+  "prompt": "Precision test. Reply only with one JSON object, no code fence or explanation. Use no tools, files, execution or web. Work only from the text below.\nConsider a simplified hotel facade. Measured left to right when facing the porch from outdoors, the clear bays are B L B B L L B B L B. B is 16 feet wide and L is 20 feet wide. Place one 8-inch wall before the first bay, between adjacent bays and after the last. Start x=0 at the outer left face, increasing rightwards. Each bay initially has one opening centered in its clear width. Each B opening is 48 inches wide, each L opening is 72 inches wide. Number bays 1 through 10 from that same left edge. Move only the opening in bay 6 by 18 inches toward bay 5. Looking out from indoors reverses left and right. Use the original exterior x coordinates for all answers except the last field.\nReturn integer inches for all fields, using exactly these keys:\n{\"span\": full exterior width, \"walls\": array of all wall center coordinates, \"before\": array of opening center coordinates before the move, \"after\": array of opening center coordinates after the move, \"jambs\": [left edge, right edge] of the revised opening in exterior coordinates, \"inside\": revised bay 6 opening center distance measured from the outer end on the observer's left when facing out from indoors}.\n",
+  "reference": {
+    "span": 2200,
+    "walls": [
+      4,
+      204,
+      452,
+      652,
+      852,
+      1100,
+      1348,
+      1548,
+      1748,
+      1996,
+      2196
+    ],
+    "before": [
+      104,
+      328,
+      552,
+      752,
+      976,
+      1224,
+      1448,
+      1648,
+      1872,
+      2096
+    ],
+    "after": [
+      104,
+      328,
+      552,
+      752,
+      976,
+      1206,
+      1448,
+      1648,
+      1872,
+      2096
+    ],
+    "jambs": [
+      1170,
+      1242
+    ],
+    "inside": 994
+  },
+  "answers": {
+    "claude-opus-5-5": {
+      "span": 2200,
+      "walls": [
+        4,
+        204,
+        452,
+        652,
+        852,
+        1100,
+        1348,
+        1548,
+        1748,
+        1996,
+        2196
+      ],
+      "before": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1224,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "after": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1206,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "jambs": [
+        1170,
+        1242
+      ],
+      "inside": 994
+    },
+    "gemini-4-carbon-high": {
+      "span": 2200,
+      "walls": [
+        4,
+        204,
+        452,
+        652,
+        852,
+        1100,
+        1348,
+        1548,
+        1748,
+        1996,
+        2196
+      ],
+      "before": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1224,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "after": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1206,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "jambs": [
+        1170,
+        1242
+      ],
+      "inside": 994
+    },
+    "gemini-helium-high": {
+      "span": 2200,
+      "walls": [
+        4,
+        204,
+        452,
+        652,
+        852,
+        1100,
+        1348,
+        1548,
+        1748,
+        1996,
+        2196
+      ],
+      "before": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1224,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "after": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1206,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "jambs": [
+        1170,
+        1242
+      ],
+      "inside": 994
+    },
+    "gpt-6.3-astra": {
+      "span": 2200,
+      "walls": [
+        4,
+        204,
+        452,
+        652,
+        852,
+        1100,
+        1348,
+        1548,
+        1748,
+        1996,
+        2196
+      ],
+      "before": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1224,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "after": [
+        104,
+        328,
+        552,
+        752,
+        976,
+        1206,
+        1448,
+        1648,
+        1872,
+        2096
+      ],
+      "jambs": [
+        1170,
+        1242
+      ],
+      "inside": 994
+    }
+  }
+}

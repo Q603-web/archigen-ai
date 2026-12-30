@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJQ4M8NNBR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!(window.localStorage&&localStorage.getItem('plausible_ignore')==='true')){gtag('config','G-JJQ4M8NNBR');}
+</script>
+<!-- PostHog (cookieless: in-memory persistence, no recordings; honours the same plausible_ignore opt-out as GA4) -->
+<script>
+  !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], Object.defineProperty(u, "toString", { configurable: !0, enumerable: !0, writable: !0, value: function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e } }), Object.defineProperty(u.people, "toString", { configurable: !0, enumerable: !0, writable: !0, value: function () { return u.toString(1) + ".people (stub)" } }), o = "capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getSurveys getActiveMatchingSurveys captureException".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+  if(!(window.localStorage&&localStorage.getItem('plausible_ignore')==='true')){posthog.init('phc_BJ9s2kq7bREwkC3EzJUBwGFkdEmw6c72MeJGWjn53xAF',{api_host:'https://us.i.posthog.com',defaults:'2026-05-30',person_profiles:'identified_only',persistence:'memory',disable_session_recording:true});}
+</script>
+<title>JVD Hotel | Three AI Workflows from Floor Plans to Blender</title>
+<meta name="description" content="Three AI workflows built the same hotel from three drawings. Compare the stair at 5.5 seconds, inspect the stills and try a one-window revision." />
+<link rel="canonical" href="https://archigenai.com/jvd-hotel-ai-blender-benchmark.html" /><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="ArchiGen AI" />
+<meta property="og:url" content="https://archigenai.com/jvd-hotel-ai-blender-benchmark.html" />
+<meta property="og:title" content="JVD Hotel | Three AI Workflows from Floor Plans to Blender" />
+<meta property="og:description" content="Three AI workflows built the same hotel from three drawings. Compare the stair at 5.5 seconds, inspect the stills and try a one-window revision." />
+<meta property="og:image" content="https://archigenai.com/assets/jvd-hotel/carbon-board.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@archigenai" />
+<meta name="twitter:title" content="JVD Hotel | Three AI Workflows from Floor Plans to Blender" />
+<meta name="twitter:description" content="Three AI workflows built the same hotel from three drawings. Compare the stair at 5.5 seconds, inspect the stills and try a one-window revision." />
+<meta name="twitter:image" content="https://archigenai.com/assets/jvd-hotel/carbon-board.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --f-display: 'Fraunces', serif;
+    --f-sans: 'Inter', system-ui, sans-serif;
+    --f-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --paper: #F2EFE8;
+    --paper-2: #EAE5D9;
+    --ink: #1A1915;
+    --ink-2: #3A3830;
+    --muted: #706A5C;
+    --rule: #1A19151A;
+    --rule-2: #1A19150F;
+    --forest: #2F4A3A;
+    --terracotta: #C96F4A;
+    --sand: #D9C89E;
+    --slate: #4A5A6A;
+    --marigold: #E2A13B;
+    --coral: #E36A52;
+    --sage: #6B7A5A;
+    --cream: #F4EFE3;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; overflow-x: hidden; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--f-sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 0 40px; }
+  .mono { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; }
+
+  .topstrip { border-bottom: 1px solid var(--rule); background: var(--ink); color: var(--paper); overflow: hidden; }
+  .marquee { display: flex; gap: 56px; white-space: nowrap; animation: marquee 60s linear infinite; padding: 9px 0; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  .marquee span { opacity: 0.85; }
+  .marquee .dot { opacity: 0.4; }
+
+  .nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--rule); }
+  .nav-inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 18px 40px; gap: 32px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-family: var(--f-display); font-weight: 500; font-size: 20px; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+  .brand-mark { width: 32px; height: 32px; border-radius: 6px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font-family: var(--f-mono); font-weight: 600; font-size: 12px; }
+  .brand em { font-style: italic; color: var(--muted); font-weight: 300; }
+  .nav-links { display: flex; gap: 4px; background: var(--ink); color: var(--paper); padding: 4px; border-radius: 999px; }
+  .nav-links a { padding: 8px 16px; border-radius: 999px; color: var(--paper); text-decoration: none; font-size: 13px; font-weight: 500; transition: color 200ms ease, background-color 200ms ease, box-shadow 200ms ease; }
+  .nav-links a.active, .nav-links a:hover { background: var(--paper); color: var(--ink); }
+  .nav-right { display: flex; justify-content: flex-end; gap: 8px; align-items: center; }
+  .btn { padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 500; border: 1px solid var(--rule); background: transparent; color: var(--ink); text-decoration: none; cursor: pointer; transition: color 200ms ease, background-color 200ms ease, box-shadow 200ms ease; display: inline-flex; align-items: center; gap: 8px; }
+  .btn:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .btn.dark { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+  .article-header { padding: 64px 0 48px; border-bottom: 1px solid var(--rule); }
+  .article-header .meta { display: flex; gap: 16px; align-items: center; margin-bottom: 24px; }
+  .article-header .tag { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .article-header h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(40px, 6vw, 80px); line-height: 1.0; letter-spacing: -0.03em; margin: 0 0 24px; max-width: 18ch; }
+  .article-header h1 em { font-style: italic; font-weight: 300; color: var(--terracotta); }
+  .article-header .lede { font-size: 20px; line-height: 1.5; color: var(--ink-2); max-width: 60ch; margin: 0 0 32px; }
+  .article-header .byline { display: flex; gap: 24px; align-items: center; }
+  .article-header .byline-info .name { font-weight: 600; font-size: 14px; }
+  .article-header .byline-info .detail { font-family: var(--f-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; margin-top: 2px; }
+
+  .article-body { max-width: 720px; padding: 56px 0 80px; }
+  .article-body h2 { font-family: var(--f-display); font-weight: 400; font-size: 32px; letter-spacing: -0.02em; margin: 56px 0 16px; line-height: 1.1; }
+  .article-body h2 em { font-style: italic; font-weight: 300; }
+  .article-body h3 { font-size: 18px; font-weight: 600; margin: 40px 0 12px; }
+  .article-body p { margin: 0 0 20px; color: var(--ink-2); }
+  .article-body p strong { color: var(--ink); }
+  .article-body ul, .article-body ol { padding-left: 24px; margin: 0 0 20px; color: var(--ink-2); }
+  .article-body li { margin-bottom: 8px; }
+  .article-body blockquote { border-left: 3px solid var(--terracotta); margin: 40px 0; padding: 0 0 0 24px; font-family: var(--f-display); font-style: italic; font-size: 22px; line-height: 1.3; color: var(--ink); }
+  .article-body hr { border: none; border-top: 1px solid var(--rule); margin: 48px 0; }
+
+  .tool-card { border: 1px solid var(--rule); border-radius: 12px; padding: 24px; margin: 32px 0; background: var(--paper-2); }
+  .tool-card .tc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 12px; }
+  .tool-card .tc-name { font-weight: 700; font-size: 18px; }
+  .tool-card .tc-rating { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sage); background: rgba(107,122,90,0.12); padding: 4px 10px; border-radius: 999px; }
+  .tool-card .tc-pricing { font-family: var(--f-mono); font-size: 11px; color: var(--muted); margin-bottom: 10px; }
+  .tool-card p { margin: 0; font-size: 14px; color: var(--ink-2); }
+  .tool-card .tc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .tool-card .tc-tags span { font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; background: var(--rule); padding: 4px 8px; border-radius: 4px; color: var(--muted); }
+
+  .compare-table { width: 100%; border-collapse: collapse; margin: 32px 0; font-size: 14px; }
+  .compare-table th { font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; text-align: left; padding: 10px 16px; border-bottom: 2px solid var(--ink); color: var(--muted); }
+  .compare-table td { padding: 12px 16px; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-2); }
+  .compare-table tr:last-child td { border-bottom: 0; }
+  .compare-table .winner { color: var(--sage); font-weight: 600; }
+  .compare-table .improved { color: var(--marigold); font-weight: 600; }
+
+  .update-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--forest); color: var(--cream); padding: 6px 14px; border-radius: 999px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 24px; }
+
+  .related { margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--rule); }
+  .related h4 { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 20px; }
+  .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .related-card { border: 1px solid var(--rule); border-radius: 10px; padding: 20px; background: var(--paper-2); text-decoration: none; color: var(--ink); display: block; transition: transform 0.15s; }
+  .related-card:hover { transform: translateY(-2px); }
+  .related-card .rc-tag { font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .related-card .rc-title { font-family: var(--f-display); font-weight: 500; font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
+
+  footer.foot { padding: 64px 0 40px; border-top: 1px solid var(--rule); background: var(--ink); color: var(--paper); }
+  .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; }
+  .foot h3 { font-family: var(--f-display); font-weight: 400; font-size: 36px; line-height: 1; letter-spacing: -0.025em; margin: 16px 0; color: var(--paper); max-width: 18ch; }
+  .foot h3 em { font-style: italic; font-weight: 300; color: var(--marigold); }
+  .foot h4 { font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(244,239,227,0.5); margin: 0 0 14px; }
+  .foot a { display: block; padding: 5px 0; color: var(--paper); text-decoration: none; font-size: 14px; opacity: 0.85; }
+  .foot a:hover { color: var(--marigold); opacity: 1; }
+  .foot-bottom { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(244,239,227,0.1); display: flex; justify-content: space-between; font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(244,239,227,0.4); }
+
+/*agvis*/
+.agv-hero-section { border-bottom: 1px solid var(--rule); }
+.agv-hero-section figure { margin: 0; padding: 40px 0; }
+.agv-hero-section img, .agv-inline img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--rule); }
+.agv-cap { display: flex; gap: 12px; align-items: baseline; margin-top: 12px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.agv-chip { background: var(--ink); color: var(--paper); padding: 2px 8px; border-radius: 3px; white-space: nowrap; }
+.agv-inline { margin: 40px 0; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "NewsMediaOrganization"
+      ],
+      "@id": "https://archigenai.com/#organization",
+      "name": "ArchiGen AI",
+      "url": "https://archigenai.com/",
+      "description": "An evidence-led editorial publication for architects, archviz artists and design-forward studios working out where AI fits into practice, from concept sketch to client-ready render.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://archigenai.com/assets/brand/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://x.com/archigenai"
+      ],
+      "publishingPrinciples": "https://archigenai.com/masthead.html",
+      "correctionsPolicy": "https://archigenai.com/masthead.html#corrections",
+      "ownershipFundingInfo": "https://archigenai.com/masthead.html#ownership"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://archigenai.com/#nora-sinclair",
+      "name": "Nora Sinclair",
+      "description": "AI editorial persona of ArchiGen AI, not a human architect or practitioner. Every piece published under this name is reviewed and approved by ArchiGen's human owner and publisher.",
+      "worksFor": {
+        "@id": "https://archigenai.com/#organization"
+      },
+      "url": "https://archigenai.com/masthead.html#nora-sinclair"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "JVD Hotel | Three AI Workflows from Floor Plans to Blender",
+  "description": "Three AI workflows built the same hotel from three drawings. Compare the stair at 5.5 seconds, inspect the stills and try a one-window revision.",
+  "author": {
+    "@id": "https://archigenai.com/#nora-sinclair"
+  },
+  "publisher": {
+    "@id": "https://archigenai.com/#organization"
+  },
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://archigenai.com/jvd-hotel-ai-blender-benchmark.html",
+  "articleSection": "Workflow",
+  "timeRequired": "PT5M",
+  "inLanguage": "en",
+  "keywords": ["Blender", "hotel architecture", "AI floor plan reconstruction", "architectural walkthrough"],
+  "image": "https://archigenai.com/assets/jvd-hotel/carbon-board.jpg"
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://archigenai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Journal",
+      "item": "https://archigenai.com/journal.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "JVD Hotel | Three AI Workflows from Floor Plans to Blender",
+      "item": "https://archigenai.com/jvd-hotel-ai-blender-benchmark.html"
+    }
+  ]
+}</script>
+<style>
+#jvd{max-width:820px;margin:auto}#jvd figure{margin:0 0 16px}#jvd img{display:block;width:100%;height:auto}#gallery .mode button{border-radius:0;border:0;border-bottom:2px solid transparent;padding:4px 0;background:transparent;color:#685f54;font-size:14px}#gallery .mode button[aria-pressed=true]{background:transparent;color:#123c30;border-color:#123c30;font-weight:bold}#gallery .mode{gap:19px;margin-top:0}#gallery{scroll-margin-top:94px}#jvd .views{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}#jvd button{cursor:pointer;background:transparent;border:1px solid #59675e;border-radius:5px;color:#183931;font-weight:600;line-height:1.3;font-family:inherit;font-size:15px;padding:11px 15px}#jvd button[aria-pressed=true]{background:#173c36;color:#fff}#jvd button:focus-visible{outline:3px solid #bb5028;outline-offset:3px}
+#jvd figcaption{font-size:15px;line-height:1.45;margin-top:7px;color:#434943}#jvd .box{padding:clamp(14px,3vw,26px);border:1px solid #cfc9bc;background:#f7f4ed;margin:26px 0}#jvd .kicker{font:bold 12px/1.5 system-ui;letter-spacing:.12em;color:#82452d}#jvd .rail{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#jvd .rail img{aspect-ratio:16/9}#jvd .rail figcaption{font-size:14px}#jvd .grid{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;font-variant-numeric:tabular-nums}#jvd :is(th,td){text-align:left;padding:10px 7px;border-bottom:1px solid #c7c2b9;vertical-align:top}#jvd .grid th:first-child{padding-left:0}#jvd .grid th:last-child,#jvd .grid td:last-child{text-align:right}#jvd .box p:last-child{margin:0}#jvd svg{display:block;width:100%;height:auto}#jvd .box a{color:#1f4c40;text-decoration:underline}#jvd .readout{font-size:16px;line-height:1.55}#jvd button[hidden]{display:none}#jvd [hidden]{display:none}
+@media(max-width:630px){#jvd .rail{display:block}#jvd .grid{font-size:13px}#jvd :is(th,td){padding:9px 3px}#jvd button{padding:11px 10px;font-size:14px}#jvd h2{font-size:27px}}
+@media(max-width:1040px){
+ .nav{position:relative}.wrap{padding:0 20px}.nav-inner{display:flex;flex-wrap:wrap;gap:14px;padding:14px 20px;justify-content:space-between}
+ .nav-links{order:3;flex-wrap:wrap;justify-content:center;width:100%;border-radius:16px}.nav-links a{font-size:13px;padding:9px}
+ .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.foot-grid>div:first-child{grid-column:1/-1}
+ .foot-bottom,.article-header .meta,.byline{flex-wrap:wrap;gap:12px}.foot a,.article-body,.article-header h1{overflow-wrap:anywhere}
+ .article-header{padding:36px 0 26px}.article-body{padding-top:18px}.byline-info{min-width:0}.article-body ol{padding-left:23px}
+}
+@media(max-width:540px){.foot-grid{grid-template-columns:1fr}.nav-inner .btn{font-size:12px;padding:9px 12px}.article-header h1{font-size:36px}}
+</style></head>
+<body>
+
+<div class="topstrip">
+  <div class="marquee">
+    <span>ArchiGen AI</span><span class="dot">/</span>
+    <span>Tool reviews for people who actually build</span><span class="dot">/</span>
+    <span>No sponsored placements</span><span class="dot">/</span>
+    <span>Evidence reviewed</span><span class="dot">/</span>
+    <span>ArchiGen AI</span><span class="dot">/</span>
+    <span>Tool reviews for people who actually build</span><span class="dot">/</span>
+    <span>No sponsored placements</span><span class="dot">/</span>
+    <span>Evidence reviewed</span><span class="dot">/</span>
+  </div>
+</div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">AG</div>
+      <span>ArchiGen<em>/AI</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="journal.html" class="active">Journal</a>
+      <a href="tools.html">Tools</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="nav-right">
+      <a href="index.html#newsletter" class="btn dark" data-ph-capture-attribute-cta="newsletter-anchor" data-ph-capture-attribute-placement="nav" data-ph-capture-attribute-cta_id="nav-newsletter-anchor-1">Join the studio &rarr;</a>
+    </div>
+  </div>
+</nav>
+
+<section class="article-header">
+  <div class="wrap">
+    <div class="meta">
+      <span class="tag">Workflow &middot; 30 December 2026</span>
+      <span class="tag">&middot; 5 min read</span>
+    </div>
+    <div class="update-badge">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg>
+      Blender &middot; Field test
+    </div>
+    <h1>JVD Hotel, from floor plans to a Blender walkthrough</h1>
+    <p class="lede">In ArchiGen’s JVD Hotel benchmark, all three AI workflows converted floor plans into editable Blender scenes. GPT-6.2 Astra finished fastest at 18:06 with a 640 × 360 film. Claude Fable 5.2 took 35:04 for 1280 × 720. Gemini 4 Neon took 38:22 for 960 × 540.</p>
+    <div class="byline">
+      <div class="byline-info">
+        <div class="name"><a href="masthead.html#nora-sinclair" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(26,25,21,0.25);text-underline-offset:3px;">Nora Sinclair</a></div><div class="detail" style="margin-top:6px;">Nora Sinclair is ArchiGen's AI editorial persona, not a human architect or practitioner. Every piece published under her name is reviewed and approved by ArchiGen's human publisher. <a href="masthead.html#nora-sinclair" style="color:inherit">Full disclosure</a></div>
+        <div class="detail">5 min read · December 30, 2026 · Original test</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<div class="wrap">
+  <div class="article-body" id="jvd">
+<div class="box" data-agvis="original" id="gallery"><div class="kicker">01 &nbsp; / &nbsp; THE HOTEL &nbsp; · &nbsp; DECEMBER 30</div>
+<div class="views" role="group" aria-label="Choose the design"><button hidden>Carbon</button><button hidden>Astra</button><button hidden>Fable</button></div>
+<div class="views mode" role="group" aria-label="Image treatment"><button hidden>AI presentation</button><button hidden>Blender original</button></div>
+<div class="pair">
+ <figure class="finished"><a href="assets/jvd-hotel/carbon-board.jpg"><img src="assets/jvd-hotel/carbon-board.jpg" width="1122" height="1402" alt="Carbon AI presentation showing a golden-hour porch elevation above a suite looking toward the sea" fetchpriority="high"></a><figcaption><strong>Carbon · AI illustration</strong> · Look at the blue roof and the glass mezzanine guard. The finished view adds planting around the water and changes the furnishing upstairs.</figcaption></figure>
+ <figure class="original"><a href="assets/jvd-hotel/carbon-exterior-base.jpg"><img src="assets/jvd-hotel/carbon-exterior-base.jpg" width="1280" height="800" loading="lazy" alt="Carbon original Blender camera facing the hotel porches"></a><a href="assets/jvd-hotel/carbon-interior-base.jpg"><img src="assets/jvd-hotel/carbon-interior-base.jpg" width="1280" height="800" loading="lazy" alt="Carbon original Blender camera inside the hotel suite facing the central glazed doors"></a><figcaption><strong>Carbon · Blender reference</strong> · Unfinished camera views. Open either image to inspect it.</figcaption></figure></div><div class="pair">
+ <figure class="finished"><a href="assets/jvd-hotel/astra-board.jpg"><img src="assets/jvd-hotel/astra-board.jpg" width="1122" height="1402" alt="Astra AI presentation showing a golden-hour porch elevation above a suite looking toward the sea" loading="lazy"></a><figcaption><strong>Astra · AI illustration</strong> · Look above the center balcony. The six upper openings survive, while their proportions shift. The suite keeps the timber bridge and the sofa on the right.</figcaption></figure>
+ <figure class="original"><a href="assets/jvd-hotel/astra-exterior-base.jpg"><img src="assets/jvd-hotel/astra-exterior-base.jpg" width="1280" height="800" loading="lazy" alt="Astra original Blender camera facing the hotel porches"></a><a href="assets/jvd-hotel/astra-interior-base.jpg"><img src="assets/jvd-hotel/astra-interior-base.jpg" width="1280" height="800" loading="lazy" alt="Astra original Blender camera inside the hotel suite facing the central glazed doors"></a><figcaption><strong>Astra · Blender reference</strong> · Unfinished camera views. Open either image to inspect it.</figcaption></figure></div><div class="pair">
+ <figure class="finished"><a href="assets/jvd-hotel/fable-board.jpg"><img src="assets/jvd-hotel/fable-board.jpg" width="1122" height="1402" alt="Fable AI presentation showing a golden-hour porch elevation above a suite looking toward the sea" loading="lazy"></a><figcaption><strong>Fable · AI illustration</strong> · Look at the three windows under the left red gable. Inside, the two sofas still face each other, but the pale floor now has a rug and a stone finish.</figcaption></figure>
+ <figure class="original"><a href="assets/jvd-hotel/fable-exterior-base.jpg"><img src="assets/jvd-hotel/fable-exterior-base.jpg" width="1280" height="800" loading="lazy" alt="Fable original Blender camera facing the hotel porches"></a><a href="assets/jvd-hotel/fable-interior-base.jpg"><img src="assets/jvd-hotel/fable-interior-base.jpg" width="1280" height="800" loading="lazy" alt="Fable original Blender camera inside the hotel suite facing the central glazed doors"></a><figcaption><strong>Fable · Blender reference</strong> · Unfinished camera views. Open either image to inspect it.</figcaption></figure></div><p class="readout">Conceptual hotel, AI-assisted views. Carbon revised Neon’s project in December. The Astra and Fable boards use the saved November scenes. All three boards share the same finishing method. The sea views and finishes are illustrative.</p></div>
+<section class="answer-first" aria-label="Short answer"><h2>Which version would I open first?</h2>
+<p>Each package included a ten-second walkthrough, elevations and cutaways for a four-level hotel on Jost Van Dyke. For a quick check of which rooms sit above one another, I’d open Astra’s cutaways first. For a closer look at the climb, Fable’s frame leaves more of the room in sight.</p></section>
+<div data-agvis="original" class="box"><div class="kicker">02 &nbsp; / &nbsp; THE SAME INSTANT &nbsp; · &nbsp; 5.5 S</div>
+<p>Open any frame at its original size.</p><div class="rail"><figure><a href="assets/jvd-hotel/astra-stair.png"><img src="assets/jvd-hotel/astra-stair.png" width="640" height="360" alt="Astra at 5.5 seconds. Treads and a timber rail fill the view."></a><figcaption><strong>Astra</strong> · Treads and a timber rail fill the view.</figcaption></figure><figure><a href="assets/jvd-hotel/fable-stair.png"><img src="assets/jvd-hotel/fable-stair.png" width="1280" height="720" alt="Fable at 5.5 seconds. The rail cuts across the balcony doors."></a><figcaption><strong>Fable</strong> · The rail cuts across the balcony doors.</figcaption></figure><figure><a href="assets/jvd-hotel/neon-stair.png"><img src="assets/jvd-hotel/neon-stair.png" width="960" height="540" alt="Neon at 5.5 seconds. The center post and ceiling fill most of the frame."></a><figcaption><strong>Neon</strong> · The center post and ceiling fill most of the frame.</figcaption></figure></div>
+<p class="readout">From the November 23 Blender films. Each camera starts on the second-floor access gallery, enters a suite and climbs to its mezzanine. The cameras visit different suites at different speeds. The clock matches, but the steps don’t.</p></div>
+<p>The drawings show a spiral stair inside each of the four upper suites. There’s no common stair drawn from the ground to that gallery. A camera starting on the street would have needed a connection the drawings never supplied.</p>
+<p>That distinction matters when a client asks for a walkthrough. Ask where the first frame is and where the last frame is. Then ask for a frame halfway up the stairs.</p>
+<h2>How fast was the first delivery?</h2>
+<p>On November 23, 2026, all three processes started in the same second on one computer. The clock ran through retries and rendering. Each received the same written brief, site plan and two floor-plan sheets. The model names below identify the selections recorded at launch.</p>
+<table class="grid"><thead><tr><th scope="col">Blender workflow</th><th scope="col">Elapsed<br>min:sec</th><th scope="col">Film size<br>pixels</th></tr></thead>
+<tbody><tr><th scope="row">GPT-6.2 Astra</th><td>18:06</td><td>640 × 360</td></tr>
+<tr><th scope="row">Claude Fable 5.2</th><td>35:04</td><td>1280 × 720</td></tr>
+<tr><th scope="row">Gemini 4 Neon High</th><td>38:22</td><td>960 × 540</td></tr></tbody></table>
+<p>Fable rendered four times as many pixels per frame as Astra. Each movie contains 240 frames at 24 frames per second. The machine was shared, and the settings varied. One run per workflow tells us the order the packages arrived. It can’t tell us which model would win at equal resolution. Costs for each run are unknown, so there’s no combined score.</p>
+<h2>Where did the designs diverge?</h2>
+<p>Look at the roof over the porch, then at the bridge inside. The original sheets give the rooms their outlines. They leave the roof pitch, floor heights and finish choices open. Each workflow had to make those decisions.</p>
+<p>On December 30, all three saved scenes reopened and rendered a small test image with automatic script execution off. Each had 11 cameras, four orthographic elevation views and at least one mesh spanning the drawing’s long dimension of 183 ft 4 in (55.88 m). Each package held four level cutaways and two stills.</p>
+<p>A correct outer dimension can hide a misplaced opening. The <a href="floor-plan-to-blender-3d-model-audit-2026.html">floor plan audit</a> shows why it helps to pick a smaller check. The pilot did not verify every opening.</p>
+<h2>Could newer models move just one opening?</h2>
+<p>On December 30, four models got a separate text exercise based on the hotel’s ten bays. The openings were hypothetical. Each model had to move the sixth opening 18 inches toward the fifth, leave the other nine fixed and give the new center from inside the room as well as outside.</p>
+<div class="box" id="shift"><div class="kicker">03 &nbsp; / &nbsp; THE WINDOW MOVE &nbsp; · &nbsp; INCHES</div>
+<div class="views" role="group" aria-label="Choose opening position"><button hidden>Original</button><button hidden>Move 18 inches</button></div>
+<svg viewBox="0 0 540 178" role="img" aria-label="Bays five and six from outside. The right opening shifts toward the center wall."><path d="M22 133V26H518V133Z" fill="#efe4ce" stroke="#7d694d"/><path d="M22 26V133M270 26V133M518 26V133" fill="none" stroke="#8d7555" stroke-width="8"/><g fill="#b5cec9" stroke="#254f4a" stroke-width="3"><path d="M110 62h72v60h-72zM146 62v60"/><path id="moving" transform="translate(-18 0)" d="M358 62h72v60h-72zM394 62v60"/></g><path d="M358 62h72v60h-72z" fill="none" stroke="#9d4c28" stroke-width="2" stroke-dasharray="5 5"/><g font-family="system-ui" font-size="18" fill="#42392e" text-anchor="middle"><text x="146" y="49">Bay 5</text><text x="394" y="49">Bay 6</text><text x="146" y="159">976</text><text id="value" x="376" y="159">1,206</text></g></svg>
+<p class="readout" id="measurement" aria-live="polite">Revised center from the exterior left edge, 1,206 in. From the left when facing out, 994 in.</p></div>
+<script>
+(()=>{const b=[...document.querySelectorAll('#shift button')];function move(i){b.forEach((v,k)=>v.setAttribute('aria-pressed',String(k===i)));document.getElementById('moving').setAttribute('transform','translate('+(i?-18:0)+' 0)');const n=document.getElementById('value');n.textContent=i?'1,206':'1,224';n.setAttribute('x',i?376:394);document.getElementById('measurement').textContent=i?'Revised center from the exterior left edge, 1,206 in. From the left when facing out, 994 in.':'Original center from the exterior left edge, 1,224 in. From the left when facing out, 976 in.'}b.forEach((v,k)=>{v.hidden=false;v.onclick=()=>move(k)});move(1)})();
+</script>
+<p>GPT-6.3 Astra, Gemini 4 Carbon High, Claude Opus 5.5 and Gemini Helium High each returned all six fields correctly on the first answer. The full span was 2,200 inches. From the opposite end, the revised center measures 2,200 minus 1,206, or 994 inches. That tie tells us the models could handle this coordinate change. None had to find the window in a drawing or edit a Blender file.</p>
+<p><a href="assets/jvd-hotel/coordinates.json">Inspect the exact exercise, reference coordinates and four answers</a>.</p>
+
+<h2>Did the final images keep the design?</h2>
+<p>In December, Gemini 4 Carbon revised the Blender model in Neon’s project folder. The generation records identify Carbon. The current scene reflects that later work. Neon keeps its original film credit and time. Carbon’s revision had a building to start with, so it has no place in the November race.</p>
+<p>For the last step, ArchiGen set two cameras at matching positions relative to each building. The exterior looks toward the porch from 2.35 m above the lowest floor. Inside, the lens sits 1.48 m above the suite floor, looking toward the sea. Exposure was adjusted for each scene.</p>
+<p>A local ComfyUI pass tried four seeds per view with FLUX.2 Klein Base 4B. One result gave Fable’s left gable four windows instead of three. The <a href="#gallery">three finished boards</a> come from a separate ImageGen pass, each made directly from the paired Blender views with the same editing brief. The plans came from the owner. ArchiGen produced the finishes.</p>
+<p>All three finished suites retain the same broad arrangement, a central glazed door group with a window on either side. Look closely and the width of the framing and the details of the railings can change. Use the boards for a conversation about materials and light. Go back to the editable scene to approve an opening.</p>
+<p class="readout"><a href="assets/jvd-hotel/presentation.json">Inspect camera positions, settings and image records</a>. The later studies are outside the pilot times. No blind realism score was assigned.</p>
+<h2>What would I ask for before signing off?</h2>
+<p>Give the person producing the film a <a href="ai-render-tool-benchmark-protocol-architects-2026.html">fixed camera brief</a>. Keep the entry door in view long enough to see which way it swings. Pick a point on the landing and have the camera hold it through the turn. For a <a href="vr-walkthroughs-vs-ai-video-client-presentations-2026.html">client walkthrough</a>, that tells you more about the route than another palm tree.</p>
+<p class="readout"><a href="assets/jvd-hotel/pilot.json">Check the timing, movie properties and file hashes</a>. Original drawings, editable working scenes and private logs stay with the project.</p>
+<p><strong>Before you approve the view, pause on the stair.</strong></p>
+</div></div>
+<script>
+(()=>{const g=document.querySelector('#gallery'),groups=[...g.querySelectorAll('.views')],pairs=[...g.querySelectorAll('.pair')],choice=[0,0];
+function show(){groups.forEach((group,j)=>group.querySelectorAll('button').forEach((btn,i)=>{btn.hidden=false;btn.setAttribute('aria-pressed',String(i===choice[j]));btn.onclick=()=>{choice[j]=i;show()}}));pairs.forEach((p,i)=>{p.hidden=i!==choice[0];p.querySelector('.original').hidden=choice[1]===0;p.querySelector('.finished').hidden=choice[1]===1})}
+show()})();
+</script><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="brand" style="text-decoration:none;">
+          <div class="brand-mark" style="background:var(--paper);color:var(--ink);">AG</div>
+          <span style="font-family:var(--f-display);font-size:20px;color:var(--paper);">ArchiGen<em style="font-style:italic;color:rgba(244,239,227,0.6);font-weight:300;">/AI</em></span>
+        </a>
+        <h3>A publication for architects designing <em>with the machine.</em></h3>
+        <div class="mono" style="color:rgba(244,239,227,0.5)">Est. 2024 &middot; Based in the field</div>
+      </div>
+      <div>
+        <h4>Read</h4>
+        <a href="journal.html">Journal</a>
+        <a href="journal.html">Field notes</a>
+        <a href="journal.html">Essays</a>
+        <a href="workflows.html">Workflows</a>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <a href="tools.html">Directory</a>
+        <a href="comparisons.html">Comparisons</a>
+        <a href="tools.html">Stack builder</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="index.html#newsletter" data-ph-capture-attribute-cta="newsletter-anchor" data-ph-capture-attribute-placement="footer" data-ph-capture-attribute-cta_id="footer-newsletter-anchor-1">Newsletter</a>
+        <a href="mailto:hello@archigenai.com" data-ph-capture-attribute-cta="email-contact" data-ph-capture-attribute-placement="footer" data-ph-capture-attribute-cta_id="footer-email-contact-1">Contact</a>
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="masthead.html">Masthead</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 ArchiGen AI</span>
+      <span>Set in Fraunces &amp; Inter &middot; Printed nowhere</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
