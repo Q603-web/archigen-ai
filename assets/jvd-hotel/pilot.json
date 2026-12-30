@@ -97,6 +97,62 @@
     "fable-exterior-base.jpg": "997e92fb63e4f2efb6b58b0de9b7a72ca58e6ebd8c9ad70150883a25d1a5c1f4",
     "fable-interior-base.jpg": "72a3411fc1bffd522a72219320c8b4ae8921124206adf138a88fb6ff7273caea",
     "fable-stair.png": "83f97f7bc95254d12b2ecaed788908205e5ece4d1f7a0d079b712016dba56030",
-    "neon-stair.png": "fa7f0bb808ec39a6ecca601bfc1c23455235c70c0ff39c14daaa3586e916e8e3"
+    "neon-stair.png": "fa7f0bb808ec39a6ecca601bfc1c23455235c70c0ff39c14daaa3586e916e8e3",
+    "fable-exterior-91131.png": "4c0e4e6c117795684b2726642aa66fa0ceb0b253d0864745f4c3f043ac0be211"
+  },
+  "sourceNotes": {
+    "checked": "2026-12-30",
+    "drawingReview": {
+      "sources": [
+        "November 23 pilot comparison, drawing and camera-route checks",
+        "Astra scene README, project heading and drawing interpretation table"
+      ],
+      "project": "White Bay, Jost Van Dyke",
+      "levels": [
+        "Sub-grade",
+        "First",
+        "Second",
+        "Mezzanine"
+      ],
+      "route": "Four second-floor suites each have a spiral stair to a mezzanine. The supplied floor plans show no common stair from ground level to the upper gallery. This describes the drawings only.",
+      "sheetsSHA256": {
+        "BASE FLOOR PLANS.jpg": "9c40ee527cd417aa14abb4b70dc25d36b006e7de220fb49cfcdbd1710cd9663a",
+        "SITE PLAN.jpg": "21e8ab912bd3e01c7493a74301f7229c02e00241a8dfc661c3e8685984fe8dd1",
+        "UPPER FLOOR PLANS.jpg": "28ba784016ef65e243b4f7bb717abda0e688d33d740018d03d0489780e4e1495"
+      }
+    },
+    "timing": {
+      "source": "November 23 pilot comparison, timing and cost notes",
+      "sharedHost": true,
+      "method": "All three workflows ran concurrently on one computer. Elapsed times include retries, file creation and rendering while the other runs were using the same host."
+    },
+    "reopen": {
+      "source": "December 30 archive check, Blender launch command and three render logs",
+      "blenderVersion": "5.3.0",
+      "launchFlags": [
+        "-b",
+        "--factory-startup",
+        "--disable-autoexec"
+      ],
+      "automaticScriptExecution": false,
+      "method": "Each scene was opened with embedded scripts disabled. An explicit local inspection script counted cameras, checked mesh spans and rendered a small CPU test image.",
+      "tests": [
+        {
+          "runFolder": "astra",
+          "sceneSHA256": "c3473d310e27c612b5b849812bb61c82187dde901ad6638194f134511ffac8fe",
+          "testImageSHA256": "1e13cedbdc446283baf7665d10d6b6af92b36ed8b50af296b17416e6145b9fa0"
+        },
+        {
+          "runFolder": "fable",
+          "sceneSHA256": "d8a17854cb893e28363cbe5374b71ef02c641096ff99f3bffbfb02e40483b036",
+          "testImageSHA256": "88e8be3f1d06f3fc2c0d894df110bacb41a229959fcec36f2437818bc14b36e0"
+        },
+        {
+          "runFolder": "neon",
+          "sceneSHA256": "948308b12f774a45471ecd81c2355eff9b3dd8d51ca6e6c9f72bc26945b073b8",
+          "testImageSHA256": "621236568b4ca39ff365d70d6934353e78a5328bd461e3bce98734fb59e91515"
+        }
+      ]
+    }
   }
 }

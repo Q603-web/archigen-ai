@@ -117,7 +117,10 @@
         {
           "seed": 91131,
           "seconds": 23.0,
-          "originalSHA256": "4c0e4e6c117795684b2726642aa66fa0ceb0b253d0864745f4c3f043ac0be211"
+          "originalSHA256": "4c0e4e6c117795684b2726642aa66fa0ceb0b253d0864745f4c3f043ac0be211",
+          "comparisonFile": "fable-exterior-91131.png",
+          "baseFile": "fable-exterior-base.jpg",
+          "observation": "Count the separate openings under the leftmost roof peak, above the balcony. The Blender view has three upper windows. The local FLUX output has four. This rejected trial is separate from the ImageGen board."
         },
         {
           "seed": 91132,
