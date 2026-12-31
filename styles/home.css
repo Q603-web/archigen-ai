@@ -22,3 +22,18 @@
 .motion-toggle:hover{background:#183c4d}
 .motion-toggle:focus-visible{outline-color:#f1be78}
 @media(max-width:650px){.cover-media{position:relative;inset:auto;z-index:0;aspect-ratio:5/4}.cover-media .cover-art,.cover-video{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:42% 50%}.cover-tools>.mono{display:none}.motion-toggle{font-size:8px;padding:10px}.cover-top{gap:8px}}
+
+/* Studio field test, kept outside the automatic Journal refresh. */
+.print-house{display:grid;grid-template-columns:minmax(0,1fr) min(35%,410px);align-items:center;gap:6%;padding-block:clamp(32px,4vw,64px);background:var(--paper-2)}
+.print-house-copy{padding-left:5%}
+.print-house h2{max-width:14ch;font-size:clamp(42px,5.5vw,82px);text-wrap:balance}
+.print-house h2 em{color:#143462}
+.print-house p{max-width:48ch;font-size:clamp(15px,1.25vw,18px);margin:22px 0 28px}
+.print-house-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+.print-house-ad{display:block;box-shadow:0 8px 26px #261f1221}
+.print-house-ad img{width:100%}
+@media(max-width:760px){
+ .print-house{grid-template-columns:1fr;gap:28px}
+ .print-house-copy{padding:0}
+ .print-house-ad{width:min(100%,400px);justify-self:center}
+}
